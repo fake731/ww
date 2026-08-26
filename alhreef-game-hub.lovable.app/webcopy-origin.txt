@@ -1,0 +1,192 @@
+Uri: https://alhreef-game-hub.lovable.app/
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\index.htm
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/1
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\1.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/2
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\2.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/3
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\3.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/4
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\4.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/5
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\5.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/6
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\6.html
+Content Type: text/html
+
+Uri: https://alhreef-game-hub.lovable.app/assets/1-CW4fsiTo.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\1-CW4fsiTo.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/2-B1PgUBo2.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\2-B1PgUBo2.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/3-wE7Q93xg.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\3-wE7Q93xg.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/4-t26zCPMn.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\4-t26zCPMn.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/5-BpAVf7T3.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\5-BpAVf7T3.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/6-CZ7eWvvI.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\6-CZ7eWvvI.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/CartSheet-C6_rPWP2.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\CartSheet-C6_rPWP2.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/Contact-D_bO0tqd.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\Contact-D_bO0tqd.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/Delivery-BN1NhOZc.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\Delivery-BN1NhOZc.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/index-B149KO5W.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\index-B149KO5W.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/LocationSection-CFW-dYGr.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\LocationSection-CFW-dYGr.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/Products-D6cRT0go.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\Products-D6cRT0go.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/Reviews-CQNyOAxS.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\Reviews-CQNyOAxS.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/routes-CQr6Nl4e.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\routes-CQr6Nl4e.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/Services-Bjj54UBJ.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\Services-Bjj54UBJ.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/SiteLayout-Chjcg-cE.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\SiteLayout-Chjcg-cE.js
+Content Type: text/javascript
+
+Uri: https://alhreef-game-hub.lovable.app/assets/styles-B9uA2WEs.css
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\assets\styles-B9uA2WEs.css
+Content Type: text/css
+
+Uri: https://alhreef-game-hub.lovable.app/favicon.png
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\favicon.png
+Content Type: image/png
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/17fe90c6-120e-4357-b5f0-6387a1210400/ip1.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\17fe90c6-120e-4357-b5f0-6387a1210400\ip1.ttf
+Content Type: font/ttf
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/41455dc6-9c8b-4cb7-ba49-d0f975104c2e/review-1.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\41455dc6-9c8b-4cb7-ba49-d0f975104c2e\review-1.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/566d471e-4065-4784-824a-b107e1970a42/ps4-slim.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\566d471e-4065-4784-824a-b107e1970a42\ps4-slim.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/61fc927f-f8c6-4084-87e5-fbfe934bbccd/ps5-slim-digital.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\61fc927f-f8c6-4084-87e5-fbfe934bbccd\ps5-slim-digital.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/6cad8e5a-c8eb-407a-90b0-7265d37e0dc8/review-5.png
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\6cad8e5a-c8eb-407a-90b0-7265d37e0dc8\review-5.png
+Content Type: image/webp
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/753f7471-a0ea-41b0-9a6c-3255adceb71d/ps5-fat-disc.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\753f7471-a0ea-41b0-9a6c-3255adceb71d\ps5-fat-disc.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/7873a9b4-9eb8-463f-87cd-d3bcf3b05d5f/ps4-pro.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\7873a9b4-9eb8-463f-87cd-d3bcf3b05d5f\ps4-pro.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/7af4c80b-4c5d-4aa9-8dda-e6d66c223ed0/logo.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\7af4c80b-4c5d-4aa9-8dda-e6d66c223ed0\logo.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/930c4453-bd01-4be1-abaa-5701d9711845/ps5-fat-digital.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\930c4453-bd01-4be1-abaa-5701d9711845\ps5-fat-digital.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/94b2aef6-f254-44a0-b6d3-e884fb296c4e/ps3.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\94b2aef6-f254-44a0-b6d3-e884fb296c4e\ps3.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/96af0d33-8e86-475e-b5f7-05dbd13bac39/review-3.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\96af0d33-8e86-475e-b5f7-05dbd13bac39\review-3.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/9f9ce979-4982-4f1a-ab7a-d6e830305527/review-4.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\9f9ce979-4982-4f1a-ab7a-d6e830305527\review-4.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/a1058457-11ac-4774-bb7d-201649f5be2e/ps5-slim-disc.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\a1058457-11ac-4774-bb7d-201649f5be2e\ps5-slim-disc.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/c7e2d1be-54fa-44b9-a0cb-94ae4a149c08/ps4-fat.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\c7e2d1be-54fa-44b9-a0cb-94ae4a149c08\ps4-fat.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/__l5e/assets-v1/d780c035-33ae-46cf-b043-5d17e124dddd/review-2.jpg
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\__l5e\assets-v1\d780c035-33ae-46cf-b043-5d17e124dddd\review-2.jpg
+Content Type: image/jpeg
+
+Uri: https://alhreef-game-hub.lovable.app/~flock.js
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\~flock.js
+Content Type: text/javascript
+
+Uri: https://cdn.gpteng.co/mcp-widgets/v1/fonts/CameraPlainVariable.woff2
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\mcp-widgets\v1\fonts\CameraPlainVariable.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hD45W1Q.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hD45W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hGA5W1Q.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hGA5W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf
+File Name: C:\Users\Lenovo\Downloads\alhreef-game-hub.lovable.app\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf
+Content Type: font/ttf
+
